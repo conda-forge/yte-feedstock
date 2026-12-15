@@ -1,13 +1,13 @@
 {% set name = "yte" %}
-{% set version = "1.9.4" %}
+{% set version = "1.9.5" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 86a47e6d722cec9419a7ac88be57d0d6c4ce28f02860393b71a66f2c674069f6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 0a5857e68add54f8e20a92b809cc5202c8a78e8804cad8d4bbf3452eb19a96ce
 
 build:
   number: 0
